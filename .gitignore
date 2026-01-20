@@ -1,0 +1,17 @@
+# Simulation waveform files
+*.vcd
+
+# Compiled simulation output
+*.out
+*.exe
+
+# Log and temp files
+*.log
+*.tmp
+
+# Editor folders
+.vscode/
+
+# OS generated files
+.DS_Store
+Thumbs.db
